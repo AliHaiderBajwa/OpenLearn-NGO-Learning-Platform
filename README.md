@@ -1,6 +1,6 @@
 # OpenLearn - NGO Learning Platform
 
-A frontend web platform built for an NGO to deliver online education to students. It has three separate portals — student, teacher, and admin — each with their own dashboards and features. Built entirely with HTML and CSS as a third semester project.
+A frontend web platform built for an NGO to deliver online education to students. It has three separate portals - student, teacher, and admin - each with their own dashboards and features. Built entirely with HTML and CSS as a third semester project.
 
 ---
 
@@ -8,7 +8,7 @@ A frontend web platform built for an NGO to deliver online education to students
 
 A multi-role e-learning platform designed for an NGO context where resources are limited and accessibility matters. Students can access study materials, submit assignments, chat, and track their progress. Teachers manage classes, grade work, and monitor students. Admins handle user management and view analytics.
 
-No JavaScript frameworks, no backend — pure HTML and CSS, which honestly makes the amount of pages and features here more impressive.
+No JavaScript frameworks, no backend - pure HTML and CSS, which honestly makes the amount of pages and features here more impressive.
 
 ---
 
@@ -49,7 +49,7 @@ vercel.json                           # deployment config for Vercel
 
 ## Notes
 
-Third semester project built as a team. The scope ended up being pretty large — 28 pages across three portals, all consistently styled. The focus was on UI design and layout rather than functionality, so interactions are mostly visual without live data.
+Third semester project built as a team. The scope ended up being pretty large - 28 pages across three portals, all consistently styled. The focus was on UI design and layout rather than functionality, so interactions are mostly visual without live data.
 
 ---
 
